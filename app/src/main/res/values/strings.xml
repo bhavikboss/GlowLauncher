@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Glow Launcher</string>
+    <string name="a11y_description">Lets Glow Launcher lock the screen on double-tap and pull down the notification shade. It does not read your screen.</string>
+</resources>
